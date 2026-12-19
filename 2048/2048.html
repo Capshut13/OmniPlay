@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>2048 - OmniPlay</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e49d5a">
+    <link rel="icon" type="image/x-icon" href="../joystick.png">
+    <link rel="apple-touch-icon" href="../icons/icon-192.png">
+    <link rel="manifest" href="../manifest.webmanifest">
+    
+    <link rel="stylesheet" href="style2048.css">
+    <script src="../pwa.js" defer></script>
+    <link rel="stylesheet" href="../fullscreen.css">
+    <script src="../sound.js"></script>
+    <script src="../fullscreen.js" defer></script>
+</head>
+<body>
+    <!-- BACKGROUND -->
+    <div class="bg"></div>
+    <div class="bg bg2"></div>
+    <div class="bg bg3"></div>
+
+    <!-- FIXED NAVBAR -->
+    <nav>
+        <div class="navbar">
+            <div class="logo"><a href="../index.html">OmniPlay</a></div>
+            <ul class="menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../games.html">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- MAIN WRAPPER -->
+    <div class="game-wrapper">
+        <a href="../games.html" class="back">← Back to Games</a>
+
+        <div class="game-container">
+            <h1>2048</h1>
+            <p class="subtitle">Swipe or use arrows or WASD to merge tiles.</p>
+
+            <div class="stats-container">
+                <div class="stat-box">Score: <span id="score">0</span></div>
+                <div class="stat-box">Best: <span id="best-score">0</span></div>
+            </div>
+
+            <!-- 4x4 SMOOTH BOARD para smooth -->
+            <div class="game-board-wrapper">
+                <div class="grid-container">
+                    <div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div>
+                    <div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div>
+                    <div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div>
+                    <div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div>
+                </div>
+                <div class="tile-container" id="tile-container">
+                    <!-- Dynamic smooth tiles render here -->
+                </div>
+            </div>
+
+            <div id="message" class="message"></div>
+
+            <button id="reset-btn" onclick="initGame()">New Game</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="../games.html">OmniPlay</a>
+            </div>
+            <p>© 2026 OmniPlay. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About Us</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Privacy_policy" target="_blank">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="../swipe.js"></script>
+    <script src="script2048.js"></script>
+</body>
+</html>

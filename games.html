@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#e49d5a">
+        <title>OmniPlay - Games</title>
+        <link rel="icon" type="image/x-icon" href="joystick.png">
+        <link rel="apple-touch-icon" href="icons/icon-192.png">
+        <link rel="manifest" href="manifest.webmanifest">
+        
+        <link rel="stylesheet" href="gamesStyle.css">
+        <script src="pwa.js" defer></script>
+    </head>
+
+    <body>
+        <!--BODY BACKGROUND-->
+        <div class="bg"></div>
+        <div class="bg bg2"></div>
+        <div class="bg bg3"></div>
+        <!--BODY BACKGROUND-->
+
+        <!--NAV-->
+        <nav>
+          <div class="navbar">
+            <div class="profpage">
+              <a href="index.html">OmniPLay</a>
+            </div>
+            <ul class="menu">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="games.html" class="active">Games</a></li>
+            </ul>
+          </div>
+        </nav>
+        <!--NAV-->
+
+        <!--GAMES SECTION CONTAINER-->
+        <main class="games-container" id="About">
+            <!-- SECTION HEADER CARD -->
+            <header class="section-header">
+                <h1>SELECT A GAME</h1>
+                <p>Choose from our collection of classic arcade games</p>
+            </header>
+
+            <!-- GAME CARDS GRID -->
+            <section class="games-grid">
+                
+                <!-- TIC TAC TOE -->
+                <article class="game-card">
+                    <div class="game-thumb-placeholder">
+                        <div class="game-icon">❌⭕</div>
+                    </div>
+                    <div class="game-info">
+                        <h2>Tic Tac Toe</h2>
+                        <p class="game-genre">Strategy</p>
+                        <p class="game-desc">Get three Xs or Os in a row to defeat the AI across three difficulty settings</p>
+                        <a href="tictacTOE/tictactoe.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                <!-- WHACK A MOLE -->
+                <article class="game-card">
+                    <div class="game-thumb-placeholder">
+                        <div class="game-icon">🦔🔨</div>
+                    </div>
+                    <div class="game-info">
+                        <h2>Whack a Mole</h2>
+                        <p class="game-genre">Arcade / Speed</p>
+                        <p class="game-desc">Clear five increasingly fast levels and catch golden moles for bonus points.</p>
+                        <a href="whackAmole/whackamole.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                <!-- REACTION TIME TEST -->
+                <article class="game-card">
+                    <div class="game-thumb-placeholder">
+                        <div class="game-icon">⚡⏱️</div>
+                    </div>
+                    <div class="game-info">
+                        <h2>Reaction Time Test</h2>
+                        <p class="game-genre">Benchmark / Reflex</p>
+                        <p class="game-desc">Wait for the screen color to switch to green and click as fast as humanly possible</p>
+                        <a href="R T G/reaction.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                <!-- DINOSAUR GAME -->
+                <article class="game-card">
+                    <div class="game-thumb-placeholder">
+                        <div class="game-icon">🦖🌵</div>
+                    </div>
+                    <div class="game-info">
+                        <h2>Dino Run</h2>
+                        <p class="game-genre">Runner / Endless</p>
+                        <p class="game-desc">Jump over cacti and crouch under swooping birds as the desert speeds by.</p>
+                        <a href="dino/dino.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                <!-- SNAKE GAME -->
+                <article class="game-card">
+                    <div class="game-thumb-placeholder">
+                        <div class="game-icon">🐍🍎</div>
+                    </div>
+                    <div class="game-info">
+                        <h2>Snake Game</h2>
+                        <p class="game-genre">Classic / Arcade</p>
+                        <p class="game-desc">Gobble up apples to grow longer, but don't crash into the walls or your own tail</p>
+                        <a href="snakeysnake/snake.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                
+                <!-- TWOERS OF HANOI GAME -->
+                <article class="game-card">
+                    <div class="game-thumb-placeholder">
+                        <div class="game-icon">🏢 ⭕</div>
+                    </div>
+                    <div class="game-info">
+                        <h2>Towers of Hanoi</h2>
+                        <p class="game-genre">Puzzle</p>
+                        <p class="game-desc"> Mathematical game or puzzle consisting of three rods and a number of disks of various diameters</p>
+                        <a href="towerHanoi/hanoi.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                <!-- 2048 yeh GAME -->
+                <article class="game-card">
+                    <div class="game-thumb-placeholder">
+                        <div class="game-icon">2️⃣0️⃣4️⃣8️⃣</div>
+                    </div>
+                    <div class="game-info">
+                        <h2>2048 Game</h2>
+                        <p class="game-genre">Puzzle</p>
+                        <p class="game-desc"> Core objective is to slide numbered tiles to combine them and create a tile with the value 2048</p>
+                        <a href="2048/2048.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                <!-- memory card GAME -->
+                <article class="game-card">
+                    <div class="game-thumb-placeholder">
+                        <div class="game-icon">🧠🎴</div>
+                    </div>
+                    <div class="game-info">
+                        <h2>Memory Card</h2>
+                        <p class="game-genre">Puzzle</p>
+                        <p class="game-desc"> Classic matching challenge where players flip face-down cards to find identical pairs using focus and recall</p>
+                        <a href="memCard/memory.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-thumb-placeholder"><div class="game-icon">🧱🏓</div></div>
+                    <div class="game-info">
+                        <h2>Brick Breaker</h2>
+                        <p class="game-genre">Arcade</p>
+                        <p class="game-desc">Bounce the ball off your paddle and smash all the bricks before you run out of lives.</p>
+                        <a href="arcade/bricks.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-thumb-placeholder"><div class="game-icon">⭐🧺</div></div>
+                    <div class="game-info">
+                        <h2>Star Catch</h2>
+                        <p class="game-genre">Reflexes</p>
+                        <p class="game-desc">Catch falling stars, dodge meteors and keep your streak alive for 45 seconds.</p>
+                        <a href="arcade/stars.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="game-thumb-placeholder"><div class="game-icon">🟢🎵</div></div>
+                    <div class="game-info">
+                        <h2>Color Echo</h2>
+                        <p class="game-genre">Memory</p>
+                        <p class="game-desc">Watch the flashing pads and repeat the sequence. Can you remember all twelve rounds?</p>
+                        <a href="arcade/echo.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+                <article class="game-card">
+                    <div class="game-thumb-placeholder">
+                        <img src="art/citrus.svg" alt="" height="140" class="game-icon">
+                    </div>
+                    <div class="game-info">
+                        <h2>Citrus Drift</h2>
+                        <p class="game-genre">Arcade / Flight</p>
+                        <p class="game-desc">Pilot a balloon over the valley, gather oranges and dodge storm clouds until sunset.</p>
+                        <a href="arcade/citrus.html" class="btn-play-sm">PLAY NOW</a>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <!--FOOTER AREAAA-->
+        <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="index.html">OmniPlay</a>
+            </div>
+            <p>© 2026 OmniPlay. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Privacy_policy" target="_blank">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+            
+    </body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#e49d5a">
+        <title>Tic Tac Toe! OmniPlay</title>
+        <link rel="icon" type="image/x-icon" href="../joystick.png">
+        <link rel="apple-touch-icon" href="../icons/icon-192.png">
+        <link rel="manifest" href="../manifest.webmanifest">
+        
+    <link rel="stylesheet" href="tictac.css">
+        <script src="../pwa.js" defer></script>
+        <link rel="stylesheet" href="../fullscreen.css">
+    <script src="../sound.js"></script>
+    <script src="../fullscreen.js" defer></script>
+</head>
+    <body>
+        <!--BODY BACKGROUND-->
+        <div class="bg"></div>
+        <div class="bg bg2"></div>
+        <div class="bg bg3"></div>
+        <!--BODY BACKGROUND-->
+
+        <!--NAV-->
+        <nav>
+            <div class="navbar">
+                <div class="logo"><a href="../index.html">OmniPlay</a></div>
+                <ul class="menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../games.html">Games</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!--NAV-->
+
+        <!--MAIN GAME CONTAINER AREA or ambot basta container-->
+        <div class="game-wrapper">
+            <a href="../games.html" class="back">← Back to Games</a>
+
+            <div class="container">
+                <h1>Tic Tac Toe</h1>
+
+                <div class="controls">
+                    <div class="control-group">
+                        <label for="playerSymbol">Choose your symbol:</label>
+                        <select class="symbol" id="playerSymbol">
+                            <option value="X">X</option>
+                            <option value="O">O</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="difficulty">Select Difficulty:</label>
+                        <select class="select" id="difficulty">
+                            <option value="easy">Easy</option>
+                            <option value="medium">Medium</option>
+                            <option value="hard">Hard</option>
+                        </select>
+                    </div>
+
+                    <div class="button-group">
+                        <button class="set" onclick="startGame()">Start Game</button>
+                        <button class="set" onclick="resetGame()">Reset</button>
+                    </div>
+                </div>
+
+                <div class="board" id="board"></div>
+                <h2 id="status">Press "Start Game" to begin!</h2>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="../index.html">OmniPlay</a>
+            </div>
+            <p>© 2026 OmniPlay. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About Us</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Privacy_policy" target="_blank">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+
+        <script src="tictactoe.js"></script>
+    </body>
+</html>

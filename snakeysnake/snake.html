@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Snake - OmniPlay</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e49d5a">
+    <link rel="icon" type="image/x-icon" href="../joystick.png">
+    <link rel="apple-touch-icon" href="../icons/icon-192.png">
+    <link rel="manifest" href="../manifest.webmanifest">
+    
+    <link rel="stylesheet" href="snakesStyle.css">
+    <script src="../pwa.js" defer></script>
+    <link rel="stylesheet" href="../controls.css">
+    <link rel="stylesheet" href="../fullscreen.css">
+    <script src="../sound.js"></script>
+    <script src="../canvas-size.js"></script>
+    <script src="../fullscreen.js" defer></script>
+</head>
+<body>
+    <!--BODY BACKGROUND-->
+    <div class="bg"></div>
+    <div class="bg bg2"></div>
+    <div class="bg bg3"></div>
+
+    <!--NAV-->
+    <nav>
+        <div class="navbar">
+            <div class="logo"><a href="../index.html">OmniPlay</a></div>
+            <ul class="menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../games.html">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!--MAIN GAME AREA-->
+    <div class="game-wrapper">
+        <a href="../games.html" class="back">← Back to Games</a>
+
+        <div class="card">
+            <h1>Snake</h1>
+            <p id="message">Swipe or use arrows or WASD to steer.</p>
+
+            <div class="canvas-container">
+                <canvas id="snakeCanvas" width="300" height="300"></canvas>
+            </div>
+
+            <div class="button-group">
+                <button id="startSnakeBtn">Start Game</button>
+                <button id="resetRound">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="../index.html">OmniPlay</a>
+            </div>
+            <p>© 2026 OmniPlay. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About Us</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Privacy_policy" target="_blank">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="../swipe.js"></script>
+    <script src="snakeScript.js"></script>
+</body>
+</html>

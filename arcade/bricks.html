@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Brick Breaker - OmniPlay</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e49d5a">
+    <link rel="icon" type="image/x-icon" href="../joystick.png">
+    <link rel="apple-touch-icon" href="../icons/icon-192.png">
+    <link rel="manifest" href="../manifest.webmanifest">
+    
+    <link rel="stylesheet" href="../dino/dinoStyles.css">
+    <link rel="stylesheet" href="arcade.css">
+    <script src="../pwa.js" defer></script>
+    <link rel="stylesheet" href="../controls.css">
+    <link rel="stylesheet" href="../fullscreen.css">
+    <script src="../sound.js"></script>
+    <script src="../canvas-size.js"></script>
+    <script src="../fullscreen.js" defer></script>
+</head>
+<body>
+    <!-- BODY BACKGROUND -->
+    <div class="bg"></div>
+    <div class="bg bg2"></div>
+    <div class="bg bg3"></div>
+
+    <!-- NAV FIXED -->
+    <nav>
+        <div class="navbar">
+            <div class="logo"><a href="../index.html">OmniPlay</a></div>
+            <ul class="menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../games.html">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- MAIN GAME WRAPPER -->
+    <div class="game-wrapper">
+        <a href="../games.html" class="back">← Back to Games</a>
+
+        <div class="card">
+            <h1>Brick Breaker</h1>
+            <p>Bounce the ball off your paddle and smash all the bricks before you run out of lives.</p>
+            <p id="message" role="status">Drag on the board or use ← and →.</p>
+            <canvas id="field" width="480" height="340"></canvas>
+            <div class="button-group">
+                <button id="startDinoBtn">Start game</button>
+                <button id="resetRound">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="../index.html">OmniPlay</a>
+            </div>
+            <p>© 2026 OmniPlay. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About Us</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Privacy_policy" target="_blank">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="field.js" data-mode="bricks"></script>
+</body>
+</html>

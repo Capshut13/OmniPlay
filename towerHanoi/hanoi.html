@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Towers of Hanoi</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e49d5a">
+    <link rel="icon" type="image/x-icon" href="../joystick.png">
+    <link rel="apple-touch-icon" href="../icons/icon-192.png">
+    <link rel="manifest" href="../manifest.webmanifest">
+    
+    <link rel="stylesheet" href="hanoiStyle.css">
+    <script src="../pwa.js" defer></script>
+    <link rel="stylesheet" href="../fullscreen.css">
+    <script src="../sound.js"></script>
+    <script src="../fullscreen.js" defer></script>
+</head>
+<body>
+    <!-- BACKGROUND -->
+    <div class="bg"></div>
+    <div class="bg bg2"></div>
+    <div class="bg bg3"></div>
+
+    <!-- NAV -->
+    <nav>
+        <div class="navbar">
+            <div class="logo"><a href="../index.html">OmniPlay</a></div>
+            <ul class="menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../games.html">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- MAIN CONTENT AREAa -->
+    <div class="hanoi-wrapper">
+        <a href="../games.html" class="back">← Back to Games</a>
+
+        <div class="game-container">
+            <h1>Towers of Hanoi</h1>
+            <p class="subtitle">Move all disks from Tower A to Tower C!</p>
+
+            <div class="stats-wrapper">
+                <div class="stats">
+                    Moves: <span id="move-count">0</span>
+                </div>
+                <div class="stats">
+                    Time: <span id="timer-display">00:00</span>
+                </div>
+            </div>
+
+            <div class="towers">
+                <div class="tower" onclick="selectTower(0)">
+                    <div class="label">Tower A</div>
+                    <div class="rod"></div>
+                    <div class="disks-container" id="tower-0"></div>
+                </div>
+
+                <div class="tower" onclick="selectTower(1)">
+                    <div class="label">Tower B</div>
+                    <div class="rod"></div>
+                    <div class="disks-container" id="tower-1"></div>
+                </div>
+
+                <div class="tower" onclick="selectTower(2)">
+                    <div class="label">Tower C</div>
+                    <div class="rod"></div>
+                    <div class="disks-container" id="tower-2"></div>
+                </div>
+            </div>
+
+            <!-- Base platform under towers -->
+            <div class="towers-base"></div>
+
+            <div id="message" class="message"></div>
+
+            <!-- Controls (Undo & Reset) -->
+            <div class="controls-group">
+                <button id="undo-btn" onclick="undoMove()" disabled>Undo</button>
+                <button id="reset-btn" onclick="initGame()">Reset Game</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="../index.html">OmniPlay</a>
+            </div>
+            <p>© 2026 OmniPlay. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About Us</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Privacy_policy" target="_blank">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="hanoiMain.js"></script>
+</body>
+</html>

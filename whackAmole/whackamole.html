@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Whack-a-Mole</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e49d5a">
+    <link rel="icon" type="image/x-icon" href="../joystick.png">
+    <link rel="apple-touch-icon" href="../icons/icon-192.png">
+    <link rel="manifest" href="../manifest.webmanifest">
+    
+    <link rel="stylesheet" type="text/css" href="whackamoleStyle.css">
+    <script src="../pwa.js" defer></script>
+    <link rel="stylesheet" href="../controls.css">
+    <link rel="stylesheet" href="../fullscreen.css">
+    <script src="../sound.js"></script>
+    <script src="../fullscreen.js" defer></script>
+</head>
+
+<body>
+    <!--BODY BACKGROUND-->
+    <div class="bg"></div>
+    <div class="bg bg2"></div>
+    <div class="bg bg3"></div>
+
+    <!--NAV-->
+    <nav>
+        <div class="navbar">
+            <div class="logo"><a href="../index.html">OmniPlay</a></div>
+            <ul class="menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../games.html">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!--MAIN GAME -->
+    <div class="game-wrapper">
+        <a href="../games.html" class="back">← Back to Games</a>
+
+        <div class="card">
+            <h1>Whack-a-Mole</h1>
+            <div class="stats-board">
+                <p>Level <span id="level">1</span>/5</p>
+                <p>Time: <span id="time">20</span>s</p>
+                <p>Score: <span id="score">0</span></p>
+            </div>
+
+            <p id="goal" role="status"></p><progress id="progress" value="0" max="8"></progress>
+            <div class="grid">
+                <button class="hole" aria-label="Mole hole"></button>
+                <button class="hole" aria-label="Mole hole"></button>
+                <button class="hole" aria-label="Mole hole"></button>
+                <button class="hole" aria-label="Mole hole"></button>
+                <button class="hole" aria-label="Mole hole"></button>
+                <button class="hole" aria-label="Mole hole"></button>
+                <button class="hole" aria-label="Mole hole"></button>
+                <button class="hole" aria-label="Mole hole"></button>
+                <button class="hole" aria-label="Mole hole"></button>
+            </div>
+
+            <div class="button-group">
+                <button id="play">Play Game</button>
+                <button id="resetRound">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="../index.html">OmniPlay</a>
+            </div>
+            <p>© 2026 OmniPlay. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#about">About Us</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Privacy_policy" target="_blank">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </footer>
+    
+    <script src="whackScript.js"></script>
+</body>
+</html>

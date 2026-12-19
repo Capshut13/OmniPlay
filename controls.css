@@ -1,0 +1,26 @@
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.button-group button, .button-group #resetRound {
+    margin: 0;
+    touch-action: manipulation;
+}
+#resetRound {
+    font: 700 1.1rem "Ubuntu", sans-serif;
+    background: #fff4dc;
+    color: #302e2c;
+    border: 3px solid #302e2c;
+    padding: .8rem 1.6rem;
+    border-radius: 50px;
+    box-shadow: 0 4px #302e2c;
+    cursor: pointer;
+}
+#resetRound:hover { background: #e49d5a; }
+#resetRound:active { transform: translateY(2px); }
+@media(max-width:520px) {
+    .button-group button[id] { font-size: 1rem; padding: .65rem 1rem; }
+}
